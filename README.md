@@ -14,6 +14,14 @@
 
  ![3](./alterar_usuarios.png)
 
+ - Excluir Usuarios:
+
+ ![4](./excluir_usuarios.png)
+
  - Login dos Usuarios:
 
- ![4](./login.png)
+ ![5](./login.png)
+
+ - Resumo dos eventos:
+
+ ![6](./resumo.png)
